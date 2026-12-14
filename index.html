@@ -685,12 +685,12 @@
   }
   .av-quote em { color: var(--orange); font-style: italic; }
   .av-icons {
-    position: absolute; left: 26px; right: 26px; bottom: 26px; z-index: 2;
-    display: flex; gap: 22px;
+    position: absolute; left: 26px; right: 150px; bottom: 26px; z-index: 2;
+    display: flex; gap: 16px;
     border-top: 1px solid rgba(255,255,255,0.15);
     padding-top: 16px;
   }
-  .av-icon-item { display: flex; flex-direction: column; align-items: flex-start; gap: 8px; max-width: 100px; }
+  .av-icon-item { display: flex; flex-direction: column; align-items: flex-start; gap: 8px; flex: 1 1 0; min-width: 0; }
   .av-icon-item i { color: var(--orange); font-size: 1.05rem; }
   .av-icon-item span {
     font-family: 'JetBrains Mono', monospace;
@@ -918,7 +918,7 @@
   @media (max-width: 560px) {
     .av-tagline-words { font-size: 1.15rem; }
     .av-quote { display: none; }
-    .av-icons { flex-wrap: wrap; gap: 14px; }
+    .av-icons { right: 26px; bottom: 92px; gap: 14px; }
   }
 
   /* ============ SERVICES ============ */
